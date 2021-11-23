@@ -13,9 +13,12 @@ All the aforementioned elements are to be uploaded and updated within their resp
 
 ## Technologies used
 A list of the technologies used on the project as a whole.
+
 * Java
 * Hibernate
 * WindowBuilder
 
 ## Commits
 You can enter [this link](https://github.com/NAVARRETE250/LIB/commits/PRO) to see all the commits from this branch.
+
+# [Git Use Guide](https://github.com/NAVARRETE250/DESKTOP/wiki/Git-use-guide)
